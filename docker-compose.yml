@@ -1,0 +1,10 @@
+services:
+  ecommerce-store:
+    build:
+      context: .
+      args:
+        VITE_API_URL: ${VITE_API_URL:-https://fakestoreapi.com}
+        VITE_TAX_RATE: ${VITE_TAX_RATE:-0.08}
+    ports:
+      - "${PORT:-8081}:80"
+    restart: unless-stopped

@@ -1,0 +1,8 @@
+# Free hosting: connect the repo in Netlify, base directory = ecommerce-store
+[build]
+  command = "npm test && npm run build"
+  publish = "dist"
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
